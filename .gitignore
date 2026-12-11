@@ -1,0 +1,31 @@
+# Model weights and adapters (on the Hub, not in git)
+models/
+adapters/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Local environment
+_env/
+_setup/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets and logs
+.hf_token
+.env
+*.log
+logs/
+
+# Generated data and results (regenerate with data/*.py, eval/*.py)
+data/*.jsonl
+eval/results_*.json
+data/env_winners.jsonl
+data/rft_*.jsonl
+!eval/cases.jsonl
+!eval/cases_multi.jsonl
